@@ -6,7 +6,7 @@ from requests.auth import HTTPBasicAuth
 # RAZORPAY_KEY_SECRET = "dTvrApHzGc2VGCw8olP3xVOL"
 
 RAZORPAY_KEY_ID = "rzp_live_U3uqExgbWBU81A"
-RAZORPAY_KEY_SECRET = "bmM5QI2zRT8q4AUFWF4XUe9U"
+RAZORPAY_KEY_SECRET = "QqWy19jTJoeUnSK3uBo1uSsy"
 
 def create_transfers(pay_id,ac,amount):
     try:
