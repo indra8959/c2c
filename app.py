@@ -4521,7 +4521,7 @@ def dr_current_success_appointment(name,fname,phone,payment_id,fee,number):
         "messaging_product": "whatsapp", 
         "to": number, "type": "template", 
         "template": { 
-            "name": "dr_payment_info", 
+            "name": "dr_payment_info_2", 
             "language": { 
                 "code": "en" 
             },
