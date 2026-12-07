@@ -1278,8 +1278,11 @@ import hashlib
 # RAZORPAY_KEY_ID = "rzp_live_R9tGl7bLSIBV6f"
 # RAZORPAY_KEY_SECRET = "dTvrApHzGc2VGCw8olP3xVOL"
 
-RAZORPAY_KEY_ID = "rzp_test_TlMQdAmmaO6PuE"
-RAZORPAY_KEY_SECRET = "XwNvd7hpUY5UK06F81X64RCR"
+# RAZORPAY_KEY_ID = "rzp_test_TlMQdAmmaO6PuE"
+# RAZORPAY_KEY_SECRET = "XwNvd7hpUY5UK06F81X64RCR"
+
+RAZORPAY_KEY_ID = "rzp_live_U3uqExgbWBU81A"
+RAZORPAY_KEY_SECRET = "QqWy19jTJoeUnSK3uBo1uSsy"
 
 # ---------- Razorpay Client ----------
 razorpay_client = razorpay.Client(
