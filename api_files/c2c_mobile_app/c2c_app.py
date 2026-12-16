@@ -1282,7 +1282,7 @@ import hashlib
 # RAZORPAY_KEY_SECRET = "XwNvd7hpUY5UK06F81X64RCR"
 
 RAZORPAY_KEY_ID = "rzp_live_U3uqExgbWBU81A"
-RAZORPAY_KEY_SECRET = "QqWy19jTJoeUnSK3uBo1uSsy"
+RAZORPAY_KEY_SECRET = "27yv31lOR95Vt1J2B5rLiTcC"
 
 # ---------- Razorpay Client ----------
 razorpay_client = razorpay.Client(
