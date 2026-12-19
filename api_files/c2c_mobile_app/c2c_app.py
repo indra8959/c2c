@@ -19,6 +19,13 @@ import re
 c2c_app = Blueprint("c2c_app", __name__)
 
 
+from api_files.c2c_mobile_app.c2c_booking_type import (
+    c2c_booking_type,
+    set_doctors_collection,
+    set_razorpay_client,
+)
+
+
 # MongoDB connection
 client = MongoClient("mongodb+srv://care2connect:connect0011@cluster0.gjjanvi.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")
 db = client["caredb"]
@@ -27,6 +34,10 @@ otp_collection = db["otp_store"]
 users_collection = db["users"]
 appointment = db["appointment"]
 doctors = db["doctors"]
+
+set_doctors_collection(doctors, appointment)
+c2c_app.register_blueprint(c2c_booking_type)
+
 medicine_orders_collection= db["medicine_orders"]
 doctor_counters = db["counters"]
 
@@ -1284,11 +1295,13 @@ import hashlib
 RAZORPAY_KEY_ID = "rzp_live_U3uqExgbWBU81A"
 RAZORPAY_KEY_SECRET = "27yv31lOR95Vt1J2B5rLiTcC"
 
+
+
 # ---------- Razorpay Client ----------
 razorpay_client = razorpay.Client(
     auth=(RAZORPAY_KEY_ID, RAZORPAY_KEY_SECRET)
 )
-
+set_razorpay_client(razorpay_client)
 # ---------- Create Order API ----------
 @c2c_app.route("/web-create-order", methods=["POST"])
 def web_create_order():
